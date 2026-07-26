@@ -1,0 +1,9 @@
+Estas son algunas cositas que me gustaria apuntar
+de lo que he aprendido con html
+
+por ejemplo href es para las rutras de los archivos
+puedo usar title para que cuando uno ponga el mouse
+encima de una foto o algo que necesite descripcion lo
+muestre y por ultimo target _blankl me sirve para
+que cuando yo haga una ruta que la siguiente
+pagina se habra en uan pagina nueva del navegador
